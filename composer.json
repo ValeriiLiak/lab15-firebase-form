@@ -1,0 +1,19 @@
+{
+    "name": "lyakhovych/lab15-firebase-form",
+    "description": "Lab 15. PHP form with Firebase Realtime Database",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Valerii Liakhovych"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.8",
+        "kreait/firebase-php": "^8.7"
+    },
+    "autoload": {
+        "files": [
+            "src/functions.php"
+        ]
+    }
+}

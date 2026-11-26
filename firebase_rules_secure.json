@@ -1,0 +1,13 @@
+{
+    "rules": {
+        "guestbook": {
+            ".read": true,
+            "$id": {
+                ".write": "!data.exists()",
+                ".validate": "newData.hasChildren(['name', 'message', 'created_at'])",
+                "name": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 100" },
+                "message": { ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 2000" }
+            }
+        }
+    }
+}
